@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Isometric Park Builder</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="game-panel">
+        <canvas id="gameCanvas" width="1280" height="760"></canvas>
+        <div class="hud top-left" id="statusStrip"></div>
+        <div class="hud bottom-left controls">
+          <div class="chip">WASD / Middle-drag: move</div>
+          <div class="chip">Wheel: zoom</div>
+          <div class="chip">Left: place / Right: inspect</div>
+        </div>
+      </section>
+      <aside class="side-panel">
+        <h1>Isometric Park</h1>
+        <p class="subtitle">Build, tune, and delight your guests.</p>
+        <section class="tool-section">
+          <h2>Tools</h2>
+          <div class="tool-grid" id="toolButtons"></div>
+        </section>
+        <section class="tool-section">
+          <h2>Actions</h2>
+          <div class="action-row">
+            <button id="pauseBtn" class="btn">Pause</button>
+            <button id="speedBtn" class="btn">Speed x1</button>
+            <button id="clearSelectionBtn" class="btn ghost">Clear Inspect</button>
+          </div>
+          <div class="action-grid">
+            <button id="starterBuildBtn" class="btn">Build Starter</button>
+            <button id="expandBuildBtn" class="btn">Expand Park</button>
+          </div>
+        </section>
+        <section class="tool-section">
+          <h2>Park Snapshot</h2>
+          <div id="metrics" class="metrics"></div>
+        </section>
+        <section class="tool-section">
+          <h2>Selection</h2>
+          <div id="selection" class="selection">Nothing selected</div>
+        </section>
+      </aside>
+    </main>
+    <script type="module" src="./game.js"></script>
+  </body>
+</html>
